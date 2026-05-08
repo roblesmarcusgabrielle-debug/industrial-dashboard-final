@@ -1,0 +1,49 @@
+
+body {
+    font-family: Inter, sans-serif;
+}
+
+.main {
+    background-color: #f5f7fa;
+}
+
+[data-testid="stMetric"] {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 1.5rem !important;
+    font-weight: 600;
+    color: #111827;
+}
+
+[data-testid="stMetricLabel"] {
+    font-size: 0.75rem !important;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #6b7280;
+}
+
+.dash-section-title {
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #4b5563;
+    margin-top: 1.2rem;
+    margin-bottom: 0.6rem;
+    border-bottom: 1px solid #d1d5db;
+    padding-bottom: 6px;
+}
+
+.stAlert {
+    border-radius: 10px;
+}
+
+[data-baseweb="tab"] {
+    font-size: 0.82rem !important;
+    font-weight: 600;
+}
